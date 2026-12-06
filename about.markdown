@@ -11,7 +11,7 @@ simple_page_title: true
   <div class="about-profile-name">
     <img class="about-profile-image" src="/assets/media/about/yuzawa-profile.jpeg" alt="Ryoga Yuzawa">
     <strong>Ryoga Yuzawa / 湯澤 凌芽</strong>
-    <p class="about-profile-summary">AI / ML engineer focused on computer vision and embedded AI for camera systems, with experience in resource-constrained model deployment, DNN design including quantization and layer conversion, power-aware HW-SW co-optimization, and profiling/debugging using GPIO instrumentation and oscilloscopes. After working on interface and circuit design, I moved into developing AI-based autofocus features for the Sony Alpha series. Previously, from 2025 to 2026, I conducted research in edge AI and robotics at UC Berkeley.</p>
+    <p class="about-profile-summary">AI / ML engineer focused on computer vision and embedded AI for camera systems, with experience in resource-constrained model deployment, DNN design including quantization and layer conversion, power-aware HW-SW co-optimization, and profiling/debugging using GPIO instrumentation and oscilloscopes. After working on interface and circuit design, I moved into developing AI-based autofocus features for the Sony Alpha series. Previously, from 2025 to 2026, I conducted research in edge AI and robotics at University of California, Berkeley.</p>
   </div>
 </div>
 
@@ -41,7 +41,7 @@ simple_page_title: true
 <div class="about-timeline">
   <div class="about-timeline-item">
     <div class="about-timeline-header">
-      <div class="about-timeline-org"><strong>UC Berkeley</strong></div>
+      <div class="about-timeline-org"><strong>University of California, Berkeley</strong></div>
       <span class="about-timeline-location">Berkeley, CA, USA</span>
     </div>
     <div class="about-timeline-detail">
@@ -72,10 +72,18 @@ simple_page_title: true
 <div class="about-inline-list">
   <div class="about-inline-item">
     <div class="about-inline-detail">
+      <div class="about-inline-title"><strong>2nd Place</strong> &mdash; Hyperspectral Object Tracking Challenge 2026</div>
+      <span class="about-inline-period">Sep. 2026</span>
+    </div>
+    <div class="about-inline-note">Ranked 2nd out of 256 teams; developed a video object segmentation algorithm using hyperspectral imagery; invited talk at IEEE Workshop on Hyperspectral Imaging and Signal Processing: Evolution in Remote Sensing (WHISPERS).</div>
+  </div>
+
+  <div class="about-inline-item">
+    <div class="about-inline-detail">
       <div class="about-inline-title"><strong>2nd Place</strong> &mdash; CVPR 2026 Workshop, IEEE Low Power Computer Vision Challenge (LPCVC), Action Recognition in Video</div>
       <span class="about-inline-period">May 2026</span>
     </div>
-    <div class="about-inline-note">Achieved 96.77% accuracy at 19 ms latency on Qualcomm Dragonwing IQ-9075 EVK with a ViT-based model using layer conversion and knowledge distillation.</div>
+    <div class="about-inline-note">Placed 2nd in Action Recognition in Video at LPCVC 2026, with 229 teams across all three tracks. Achieved 96.77% accuracy at 19 ms latency on Qualcomm Dragonwing IQ-9075 EVK with a ViT-based model using layer conversion and knowledge distillation.</div>
   </div>
 
   <div class="about-inline-item">
