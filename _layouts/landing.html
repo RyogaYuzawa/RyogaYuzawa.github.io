@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="home">
+  <article class="post">
+    <div class="section-heading page-section-heading">
+      <h2 class="post-list-heading">About</h2>
+    </div>
+    <div class="post-content">
+      {% capture about_content %}{% include about-content.md %}{% endcapture %}
+      {{ about_content | markdownify }}
+    </div>
+  </article>
+
+  {% include entry-list.html collection="projects" title="Projects" show_rss=false %}
+  {% include entry-list.html collection="posts" title="Posts" %}
+</div>

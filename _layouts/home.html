@@ -5,74 +5,12 @@ layout: default
 <div class="home">
   {%- assign trimmed_content = content | strip -%}
   {%- assign entry_collection = page.entry_collection | default: "posts" -%}
-  {%- assign entries = site[entry_collection] | sort: "date" | reverse -%}
   {%- if trimmed_content != "" -%}
     <div class="home-body">
       {{ content }}
     </div>
   {%- endif -%}
 
-  {%- if entries.size > 0 -%}
-    <div class="section-heading{% if page.centered_page_title %} page-section-heading{% endif %}">
-      <h2 class="post-list-heading">{{ page.list_title | default: "Latest Posts" }}</h2>
-    </div>
-    <ul class="post-list">
-      {%- for post in entries -%}
-      {%- assign card_title = post.list_title | default: post.title -%}
-      <li class="post-item">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        <div class="post-header-container">
-          <h3>
-            <a class="post-link" href="{{ post.url | relative_url }}">
-              {{ card_title | escape }}
-            </a>
-          </h3>
-        </div>
-        
-        <div class="post-meta">
-          <span class="post-date">{{ post.date | date: date_format }}</span>
-          {%- if post.author -%}
-            <span class="post-author">{{ post.author }}</span>
-          {%- endif -%}
-        </div>
-        
-        <!-- サムネイル画像と記事の内容 -->
-        <div class="post-preview">
-          <div class="post-thumbnail{% unless post.image %} post-thumbnail-placeholder{% endunless %}">
-            {%- if post.image -%}
-              <img src="{{ post.image | relative_url }}" alt="{{ card_title }}" class="thumbnail-img">
-            {%- else -%}
-              <div class="thumbnail-fallback" aria-hidden="true">
-                <span class="thumbnail-fallback-mark">e</span>
-              </div>
-            {%- endif -%}
-          </div>
-          
-          <div class="post-excerpt">
-            {%- if post.summary -%}
-              {{ post.summary | normalize_whitespace }}
-            {%- elsif post.excerpt -%}
-              {{ post.excerpt | markdownify | strip_html | normalize_whitespace | remove_first: "Introduction " | truncate: 360 }}
-            {%- else -%}
-              {%- assign content = post.content | markdownify | strip_html | normalize_whitespace | remove_first: "Introduction " | truncate: 400, '...' -%}
-              {{ content }}
-            {%- endif -%}
-          </div>
-        </div>
-        
-        <!-- タグ表示 -->
-        {%- if post.tags -%}
-          <div class="post-tags">
-            {%- for tag in post.tags -%}
-              <span class="tag">{{ tag }}</span>
-            {%- endfor -%}
-          </div>
-        {%- endif -%}
-      </li>
-      {%- endfor -%}
-    </ul>
-
-    <p class="rss-subscribe"><a href="{{ "/feed.xml" | relative_url }}">RSS feed</a></p>
-  {%- endif -%}
+  {% include entry-list.html collection=entry_collection title=page.list_title centered_title=page.centered_page_title %}
 
 </div>
