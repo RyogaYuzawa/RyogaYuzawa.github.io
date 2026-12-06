@@ -11,7 +11,7 @@ simple_page_title: true
   <div class="about-profile-name">
     <img class="about-profile-image" src="/assets/media/about/yuzawa-profile.jpeg" alt="Ryoga Yuzawa">
     <strong>Ryoga Yuzawa / 湯澤 凌芽</strong>
-    <p class="about-profile-summary">AI / ML engineer focused on computer vision and embedded AI for camera systems, with experience in resource-constrained model deployment, DNN design including quantization and layer conversion, power-aware HW-SW co-optimization, and profiling/debugging using GPIO instrumentation and oscilloscopes. After working on interface and circuit design, I moved into developing AI-based autofocus features for the Sony Alpha series. Previously, from 2025 to 2026, I conducted research in computer vision and edge AI at UC Berkeley through Sony's overseas study program.</p>
+    <p class="about-profile-summary">AI / ML engineer focused on computer vision and embedded AI for camera systems, with experience in resource-constrained model deployment, DNN design including quantization and layer conversion, power-aware HW-SW co-optimization, and profiling/debugging using GPIO instrumentation and oscilloscopes. After working on interface and circuit design, I moved into developing AI-based autofocus features for the Sony Alpha series. Previously, from 2025 to 2026, I conducted research in edge AI and robotics at UC Berkeley.</p>
   </div>
 </div>
 
@@ -20,21 +20,11 @@ simple_page_title: true
 <div class="about-timeline">
   <div class="about-timeline-item">
     <div class="about-timeline-header">
-      <div class="about-timeline-org"><strong>UC Berkeley</strong></div>
-      <span class="about-timeline-location">Berkeley, CA, USA</span>
-    </div>
-    <div class="about-timeline-detail">
-      <div class="about-timeline-role">Visiting Researcher &mdash; Mechanical Systems Control Lab (Berkeley AI Research)</div>
-      <span class="about-timeline-period">Aug. 2025 - Aug. 2026</span>
-    </div>
-  </div>
-  <div class="about-timeline-item">
-    <div class="about-timeline-header">
       <div class="about-timeline-org"><strong>Sony</strong></div>
       <span class="about-timeline-location">Tokyo, Japan</span>
     </div>
     <div class="about-timeline-detail">
-      <div class="about-timeline-role">Sr. AI/ML Engineer &mdash; Camera Embedded AI</div>
+      <div class="about-timeline-role">AI/ML Engineer &mdash; Camera Embedded AI</div>
       <span class="about-timeline-period">Apr. 2023 - Present</span>
     </div>
   </div>
@@ -46,9 +36,19 @@ simple_page_title: true
   </div>
 </div>
 
-## Education
+## Academic Background
 
 <div class="about-timeline">
+  <div class="about-timeline-item">
+    <div class="about-timeline-header">
+      <div class="about-timeline-org"><strong>UC Berkeley</strong></div>
+      <span class="about-timeline-location">Berkeley, CA, USA</span>
+    </div>
+    <div class="about-timeline-detail">
+      <div class="about-timeline-role">Visiting Researcher &mdash; Mechanical Systems Control Lab, Berkeley AI Research</div>
+      <span class="about-timeline-period">Aug. 2025 - Aug. 2026</span>
+    </div>
+  </div>
   <div class="about-timeline-item">
     <div class="about-timeline-header">
       <div class="about-timeline-org"><strong>Shinshu University</strong></div>
@@ -93,6 +93,7 @@ simple_page_title: true
   <div class="about-inline-item">
     <div class="about-inline-detail">
       <div class="about-inline-title"><strong>Subject recognition method for cameras</strong></div>
+      <span class="about-inline-period">Jan. 2026</span>
     </div>
   </div>
 
