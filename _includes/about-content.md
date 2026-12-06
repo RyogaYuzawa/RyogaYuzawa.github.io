@@ -58,6 +58,16 @@
       <span class="about-timeline-period">Apr. 2016 - Mar. 2018</span>
     </div>
   </div>
+  <div class="about-timeline-item">
+    <div class="about-timeline-header">
+      <div class="about-timeline-org"><strong>National Institute of Technology</strong></div>
+      <span class="about-timeline-location">Nagano, Japan</span>
+    </div>
+    <div class="about-timeline-detail">
+      <div class="about-timeline-role">Associate &mdash; Electronic Control Engineering</div>
+      <span class="about-timeline-period">Apr. 2011 - Mar. 2016</span>
+    </div>
+  </div>
 </div>
 
 ## Awards
