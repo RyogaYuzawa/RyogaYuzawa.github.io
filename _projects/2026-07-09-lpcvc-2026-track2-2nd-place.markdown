@@ -34,6 +34,7 @@ The submitted model was evaluated on the Qualcomm Dragonwing IQ-9075 EVK through
   <span class="image-credit">Credit: Qualcomm</span>
 </div>
 
+- **Team members**: Tasuku Takagi, Ryoga Yuzawa
 - **Model**: DecomposedVideoMAE (ViT-B, 112px, float)
 - **Latency**: 19.322 ms on Dragonwing IQ-9075 EVK
 - **LB Accuracy**: 96.776%

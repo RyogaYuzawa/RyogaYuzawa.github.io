@@ -29,6 +29,7 @@ We developed a **video object segmentation algorithm using hyperspectral imagery
 
 ## Implementation and Result
 
+- **Team members**: Ryoga Yuzawa, Tasuku Takagi
 - **Result**: 2nd Place — Sep. 2026
 - **Participating teams**: 256
 - **Task**: Object tracking

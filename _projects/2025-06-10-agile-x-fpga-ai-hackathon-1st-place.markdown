@@ -27,6 +27,7 @@ Our team's participation and win are featured in [Sony's official interview](htt
 
 ## Implementation and Result
 
+- **Team members**: Ryoga Yuzawa, Tasuku Takagi, Motoyuki Sugioka
 - **Result**: 1st Place — Jun. 2025
 - **Platform**: AMD Kria KV260
 - **Model / Accelerator**: CenterNet on DPU IP
