@@ -1330,3 +1330,133 @@ hr {
         padding: 18px !important;
     }
 }
+
+/* Keep the full About readable on narrow screens without compressing titles. */
+@media (max-width: 640px) {
+    .about-content.post-content {
+        padding: 20px 16px;
+        font-size: 15px;
+        line-height: 1.7;
+        letter-spacing: 0;
+    }
+
+    .about-content .about-profile-name {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 80px;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .about-content .about-profile-name > strong {
+        grid-column: 1;
+        grid-row: 1;
+        font-size: 16px;
+        text-wrap: balance;
+    }
+
+    .about-content img.about-profile-image {
+        grid-column: 2;
+        grid-row: 1;
+        float: none;
+        width: 80px;
+        margin: 0;
+    }
+
+    .about-content .about-profile-summary {
+        grid-column: 1 / -1;
+        margin: 0;
+    }
+
+    .about-content .about-profile-summary,
+    .about-content .about-inline-note,
+    .about-content .about-timeline-note,
+    .about-content > p {
+        font-size: 15px !important;
+        line-height: 1.7;
+        overflow-wrap: break-word;
+    }
+
+    .about-content h2 {
+        font-size: 19px;
+        margin-top: 28px;
+        margin-bottom: 14px;
+        line-height: 1.35;
+    }
+
+    .about-content > h2:first-child {
+        margin-top: 0;
+    }
+
+    .about-content .about-timeline-header,
+    .about-content .about-timeline-detail,
+    .about-content .about-inline-detail {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .about-content .about-timeline-header {
+        margin-bottom: 8px;
+    }
+
+    .about-content .about-timeline-org,
+    .about-content .about-timeline-role,
+    .about-content .about-inline-title {
+        font-size: 15px;
+        line-height: 1.55;
+        overflow-wrap: break-word;
+        word-break: normal;
+        text-wrap: pretty;
+    }
+
+    .about-content .about-timeline-location,
+    .about-content .about-timeline-period,
+    .about-content .about-inline-period {
+        max-width: none;
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.5;
+        text-align: left;
+    }
+
+    .about-content .about-timeline-item,
+    .about-content .about-inline-item {
+        margin-bottom: 20px;
+    }
+
+    .about-content .about-inline-note {
+        margin-top: 8px;
+    }
+
+    .home > .section-heading {
+        margin-top: 16px;
+    }
+
+    .home .post-link {
+        font-size: 17px;
+        line-height: 1.45;
+        overflow-wrap: break-word;
+    }
+
+    .home .post-excerpt {
+        font-size: 14px !important;
+        line-height: 1.65;
+    }
+}
+
+/* Let English words break at dictionary hyphenation points, including Safari. */
+.about-content .about-profile-summary,
+.about-content .about-timeline-org,
+.about-content .about-timeline-role,
+.about-content .about-inline-title,
+.about-content .about-inline-note,
+.about-content .about-timeline-note,
+.about-content > p,
+.home .post-link,
+.home .post-excerpt {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    word-break: normal;
+    overflow-wrap: break-word;
+}

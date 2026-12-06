@@ -7,7 +7,7 @@
       {%- for post in entries -%}
       {%- assign card_title = post.list_title | default: post.title -%}
       <li class="post-item">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        {%- assign date_format = post.date_format | default: site.minima.date_format | default: "%b %-d, %Y" -%}
         <div class="post-header-container">
           <h3>
             <a class="post-link" href="{{ post.url | relative_url }}">

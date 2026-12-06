@@ -14,7 +14,7 @@ layout: default
   </header>
   {%- endif -%}
 
-  <div class="post-content">
+  <div class="post-content{% if page.content_class %} {{ page.content_class }}{% endif %}">
     {{ content }}
   </div>
 
