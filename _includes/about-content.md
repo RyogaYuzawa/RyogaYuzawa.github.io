@@ -4,7 +4,7 @@
   <div class="about-profile-name">
     <img class="about-profile-image" src="/assets/media/about/yuzawa-profile.jpeg" alt="Ryoga Yuzawa">
     <strong>Ryoga Yuzawa / 湯澤 凌芽</strong>
-    <p class="about-profile-summary">AI / ML engineer focused on computer vision and embedded AI for camera systems, with experience in resource-constrained model deployment, DNN design including quantization and layer conversion, power-aware HW-SW co-optimization, and profiling / debugging using GPIO instrumentation and oscilloscopes. After working on interface and circuit design, I moved into developing AI-based autofocus features for the Sony Alpha series. Previously, I conducted research in edge AI and robotics at University of California, Berkeley.</p>
+    <p class="about-profile-summary">Senior AI/ML engineer focused on computer vision and embedded AI for camera systems, with experience in resource-constrained model deployment, DNN design including quantization and layer conversion, power-aware HW-SW co-optimization, and profiling / debugging using GPIO instrumentation and oscilloscopes. After working on interface and circuit design, I moved into developing AI-based autofocus features for the Sony Alpha series. Previously, I conducted research in edge AI and robotics at University of California, Berkeley.</p>
   </div>
 </div>
 
@@ -17,7 +17,7 @@
       <span class="about-timeline-location">Tokyo, Japan</span>
     </div>
     <div class="about-timeline-detail">
-      <div class="about-timeline-role">AI / Software Engineer &mdash; Camera Embedded AI</div>
+      <div class="about-timeline-role">Senior AI/ML Engineer &mdash; Camera Embedded AI</div>
       <span class="about-timeline-period">Apr. 2023 - Present</span>
     </div>
   </div>
